@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Lasya Krishna - Resume</title>
+
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d2430;
+    --accent: #1f4e79;
+    color-scheme: light;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: #f3f5f8;
+    color: var(--text);
+    font: 14px/1.5 Calibri, Arial, sans-serif;
+  }
+
+  main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 40px;
+    background: var(--bg);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  }
+
+  header {
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--accent);
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    color: var(--accent);
+  }
+
+  header p {
+    margin: 5px 0;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+    border-bottom: 1px solid var(--accent);
+    margin: 22px 0 8px;
+    padding-bottom: 4px;
+  }
+
+  h3 {
+    font-size: 1rem;
+    margin: 10px 0 2px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  p, ul {
+    margin: 4px 0;
+  }
+
+  ul {
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 3px;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  .project {
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    color: #555;
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 600px) {
+    main {
+      margin: 0;
+      padding: 22px;
+    }
+
+    h3 {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
+
+  @media print {
+    :root {
+      --bg: #ffffff;
+      --text: #000000;
+      --accent: #1f4e79;
+      color-scheme: light;
+    }
+
+    body {
+      background: white;
+      font-size: 11pt;
+    }
+
+    main {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+    }
+
+    a {
+      color: #000;
+    }
+
+    @page {
+      size: A4;
+      margin: 16mm;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<main>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Lasya Krishna</h1>
+
+    <p>
+      Lasya Krishna kuncham |
+      +91 9177737598 |
+       Banglore, India
+    </p>
+
+    <p>
+      <a href="https://www.linkedin.com/in/lasya-krishnaL">LinkedIn</a> |
+      <a href="https://github.com/lasyakrishna">GitHub</a>
+    </p>
+  </header>
+
+
+  <!-- SUMMARY -->
+  <section>
+    <h2>Professional Summary</h2>
+
+    <p>
+      B.Tech student interested in Artificial Intelligence,
+      Machine Learning and Software Development. Experienced
+      in building projects using Python and web technologies,
+      with an interest in problem-solving, open-source
+      contributions and developing practical applications.
+    </p>
+  </section>
+
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Education</h2>
+
+    <h3>
+      <span>Bachelor of Technology, Newton Shool Of Technology</span>
+      <span>2026 – 2030</span>
+    </h3>
+
+    <p>Branch: CSE Ai&Ml</p>
+    <p>University: S-Vyasa Deemed To Be University </p>
+  </section>
+
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Technical Skills</h2>
+
+    <p>
+      <strong>Programming Languages:</strong>
+      Python, JavaScript
+    </p>
+
+    <p>
+      <strong>Web Technologies:</strong>
+      HTML, CSS
+    </p>
+
+    <p>
+      <strong>Tools:</strong>
+      Git, GitHub, VS Code, Jupyter Notebook
+    </p>
+
+    <p>
+      <strong>Areas of Interest:</strong>
+      Artificial Intelligence, Machine Learning,
+      Large Language Models
+    </p>
+  </section>
+
+
+  <!-- PROJECTS -->
+  
+<section>
+  <h2>Projects</h2>
+
+  <!-- LLM Pipeline Explorer -->
+  <div class="project">
+    <h3>
+      <span>LLM Pipeline Explorer</span>
+      <span>2026</span>
+    </h3>
+
+    <p class="subtitle">HTML, CSS, JavaScript, Transformers.js</p>
+
+    <ul>
+      <li>Developed an interactive tool to explore tokenization,
+      vocabulary creation and text embeddings.</li>
+      <li>Implemented text processing and embedding visualization features.</li>
+    </ul>
+
+    <p>
+        GitHub URL
+        <a href="https://github.com/lasyakrishna/llm-pipeline-explorer" target="_blank">
+            https://github.com/lasyakrishna/llm-pipeline-explorer
+        </a>
+    </p>
+  </div>
+
+
+  <!-- LLM Playground -->
+  <div class="project">
+    <h3>
+      <span>LLM Playground</span>
+      <span>2026</span>
+    </h3>
+
+    <p class="subtitle"HTML, CSS, JavaScript></p>
+
+    <ul>
+      <li>Built a project to experiment with Large Language Model interactions.</li>
+      <li>Explored LLM-based application development.</li>
+    </ul>
+
+    <p>
+        GitHub
+        <a href="https://github.com/lasyakrishna/llm_playground" target="_blank"> 
+            https://github.com/lasyakrishna/llm_playground 
+        </a>
+    </p>
+  </div>
+
+
+  <!-- Digital Detective -->
+ <div class="project">
+  <h3>
+    <span>Digital Detective</span>
+    <span>2026</span>
+  </h3>
+
+  <p class="subtitle">
+    Python 3, Git, GitHub, Terminal, Computer Networking
+  </p>
+
+  <ul>
+    <li>Completed nine hands-on missions exploring
+    computer architecture, operating systems, programming
+    and networking fundamentals.</li>
+
+    <li>Practiced Python scripting, command-line operations,
+    data representation and Git workflows.</li>
+  </ul>
+
+  <p>
+    GitHub
+    <a href="https://github.com/lasyakrishna/digital-detective-8534"
+       target="_blank" > 
+        https://github.com/lasyakrishna/digital-detective-8534
+    </a>
+  </p>
+</div> 
+
+
+  <!-- Personal Portfolio -->
+  <div class="project">
+    <h3>
+      <span>Personal Portfolio Website</span>
+      <span>2026</span>
+    </h3>
+
+    <p class="subtitle">HTML, CSS</p>
+
+    <ul>
+      <li>Created a personal portfolio to showcase projects,
+      skills and developer profile.</li>
+      <li>Deployed the website using Vercel.</li>
+    </ul>
+
+     <p>
+    GitHub URL:
+    <a href="https://github.com/lasyakrishna/lasya-portfolio"
+       target="_blank">
+        https://github.com/lasyakrishna/lasya-portfolio
+    </a>
+    |
+    Versel URL:
+    <a href="https://lasya-portfolio-lemon.vercel.app" target="_blank">
+        https://lasya-portfolio-lemon.vercel.app 
+    </a>
+</p>
+  </div>
+
+</section> 
+
+
+    <div class="project">
+      <h3>
+        <span>Personal Portfolio Website</span>
+        <span>2026</span>
+      </h3>
+
+      <p class="subtitle">HTML, CSS</p>
+
+      <ul>
+        <li>
+          Created a personal portfolio to showcase
+          projects, skills and developer profile.
+        </li>
+        <li>
+          Deployed the website using Vercel.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- OPEN SOURCE -->
+  <section>
+    <h2>Open Source Contributions</h2>
+
+    <h3>
+      <span>Real Python Materials - GitHub</span>
+      <span>2026</span>
+    </h3>
+
+    <ul>
+      <li>
+        Contributed to an open-source repository
+        through GitHub.
+      </li>
+      <li>
+        Created a feature branch and submitted a
+        pull request following contribution guidelines.
+      </li>
+    </ul>
+
+    <p>
+      <a href="https://github.com/nst-org/realpython-materials">
+        View Repository
+          https://github.com/nst-org/realpython-materials
+      </a>
+    </p>
+  </section>
+
+
+  <!-- ACHIEVEMENTS -->
+  <section>
+    <h2>Achievements and Activities</h2>
+
+    <ul>
+      <li>Participated in open-source development activities.</li>
+      <li>Developing practical programming projects.</li>
+      <li>Continuously learning Python and web development.</li>
+    </ul>
+  </section>
+
+</main>
+
+</body>
+</html>
+ 
